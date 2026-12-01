@@ -1,6 +1,6 @@
 # nrp-sdlc-cycle
 
-Executable run plan (noizu.run-plan/v1) that runs ONE full revolution of the sdlc-engineer continuous-improvement loop over a mature product repo — discover, plan, build, verify, release, operate, learn, experiment, grow — stage-gated by the loop's Exit Gates, producing the loop record plus the tickets, QA verdict, triage table, and retro each stage owes.
+Executable run plan (nrp.run-plan/v1) that runs ONE full revolution of the sdlc-engineer continuous-improvement loop over a mature product repo — discover, plan, build, verify, release, operate, learn, experiment, grow — stage-gated by the loop's Exit Gates, producing the loop record plus the tickets, QA verdict, triage table, and retro each stage owes.
 
 ## Install
 

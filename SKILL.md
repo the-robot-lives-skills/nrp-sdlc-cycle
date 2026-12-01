@@ -1,7 +1,7 @@
 ---
 name: nrp-sdlc-cycle
 description: >
-  Executable run plan (noizu.run-plan/v1) that runs ONE full revolution of the
+  Executable run plan (nrp.run-plan/v1) that runs ONE full revolution of the
   sdlc-engineer continuous-improvement loop over a mature product repo — discover, plan,
   build, verify, release, operate, learn, experiment, grow — stage-gated by the loop's
   Exit Gates, producing the loop record plus the tickets, QA verdict, triage table, and
@@ -18,7 +18,7 @@ This plan promotes **one revolution** of the sdlc-engineer loop, gate by gate, w
 evidence at every stage. The ongoing loop itself remains **sdlc-engineer**'s job — this
 plan is one turn of the crank, not the orchestrator.
 
-The normative contract is `plan.yaml` (schema `noizu.run-plan/v1`). The runner validates
+The normative contract is `plan.yaml` (schema `nrp.run-plan/v1`). The runner validates
 it, collects inputs, executes steps in order, enforces milestone gates, and supports
 crash-safe resume.
 
